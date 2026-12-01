@@ -1,2 +1,1 @@
-# bot-discord-talk-ai-
-ai bot for discord
+هاذا الكود مو جاهز تابع ذا الفيديو للشرح 
